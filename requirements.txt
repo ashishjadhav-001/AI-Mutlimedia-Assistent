@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymupdf
+sentence-transformers
+faiss-cpu
+google-generativeai
+python-multipart
+pillow
+pandas
+camelot-py
